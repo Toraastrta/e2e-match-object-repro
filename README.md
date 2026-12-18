@@ -1,6 +1,6 @@
-# e2e: `toMatchObject` accepts any value for a keyless built-in
+# e2e: `toMatchObject` accepts `null` or a plain object for a keyless built-in
 
-`toMatchObject` documents that it "requires every property of `expected` to match recursively". A `URLSearchParams`, `Headers`, or boxed `Number` or `Boolean` in `expected` has no enumerable keys, so the subset check finds nothing to compare and accepts any value, even `null`. `toEqual` rejects the same pair.
+`toMatchObject` documents that it "requires every property of `expected` to match recursively". A `URLSearchParams`, `Headers`, or boxed `Number` or `Boolean` in `expected` has no enumerable keys, so the subset check finds nothing to compare and accepts `null`. `toEqual` rejects the same pair.
 
 ## Run
 
